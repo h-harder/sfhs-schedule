@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-25T05:29:12.743Z",
+ "updated": "2026-12-08T00:32:46.196Z",
  "source": "https://calendar.google.com/calendar/ical/c_499267f7da4e582cf1204186abd13af7b0e2369be2d471856f5af64f3a9a0454%40group.calendar.google.com/public/basic.ics",
  "first": "2025-08-11",
  "last": "2027-06-18",
@@ -2001,7 +2001,9 @@
   },
   "2026-12-14": {
    "type": "special",
-   "title": "Special Collaboration"
+   "title": "Special Collaboration",
+   "start": "09:00",
+   "end": "11:00"
   },
   "2026-12-15": {
    "type": "finals",
